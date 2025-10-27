@@ -1,0 +1,143 @@
+/* Global CSS Variables for White-label Customization */
+:root {
+  --primary-color: #2BA7E2;
+  --secondary-color: #0193DC;
+  --accent-color: #F8C301;
+  --background-color: #F9FBFD;
+  --text-color: #0C101A;
+  --text-secondary-color: #919FAE;
+  --white-color: #FFFFFF;
+  --black-color: #000000;
+  --primary-font: 'Open Sans', sans-serif;
+  --secondary-font: Arial, sans-serif;
+}
+
+/* Global Styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--primary-font);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--white-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* Page Content Styles */
+.page-content {
+  padding: 40px 0;
+  background: var(--white-color);
+}
+
+.page-content h1 {
+  color: var(--primary-color);
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.page-content p {
+  color: var(--text-color);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Utility Classes */
+.text-primary {
+  color: var(--primary-color) !important;
+}
+
+.bg-primary {
+  background-color: var(--primary-color) !important;
+}
+
+.btn-primary {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+}
+
+.btn-primary:hover {
+  background-color: var(--secondary-color) !important;
+  border-color: var(--secondary-color) !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .page-content {
+    padding: 20px 0;
+  }
+  
+  .page-content h1 {
+    font-size: 24px;
+  }
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Focus Styles for Accessibility */
+.btn:focus,
+.nav-link:focus,
+a:focus {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+/* Loading States */
+.loading {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+/* Image Optimization */
+img {
+  max-width: 100%;
+  height: auto;
+}
+.section-title {
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 38px;
+  letter-spacing: 0.3px;
+  color: var(--primary-color);
+  text-align: center;
+  margin-bottom: 16px;
+  position: relative;
+  display: inline-block;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 80px;       /* độ dài gạch */
+  height: 3px;       /* độ dày gạch */
+  color: var(--primary-color);
+  border-radius: 2px;
+  margin: 6px auto 0; /* canh giữa dưới chữ */
+}
+
+
+
+
+/* Print Styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

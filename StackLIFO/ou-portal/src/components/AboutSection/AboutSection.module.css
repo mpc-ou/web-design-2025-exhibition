@@ -1,0 +1,300 @@
+.aboutSection {
+  position: relative;
+  width: 100%;
+  padding: 80px 0;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.headerBg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background: #F9FBFD;
+  border-radius: 4px;
+  z-index: -1;
+}
+
+/* Principal Section Styles */
+.principalSection {
+  margin-bottom: 80px;
+}
+
+.cardIconWrapper {
+  display: flex;              /* Giữ flex để căn giữa icon bên trong */
+  justify-content: center;    /* Icon nằm giữa trong vòng tròn */
+  align-items: center;
+  width: 60px;
+  height: 60px;
+  background: #FFFFFF;
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.04);
+  border-radius: 50%;
+  margin-bottom: 16px;
+  margin-left: 0;             /* Đảm bảo căn trái */
+}
+.sectionTitle {
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 38px;
+  letter-spacing: 0.3px;
+  color: var(--primary-color);
+  margin-bottom: 16px;
+  position: relative;
+  display: inline-block;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 100%;   /* gạch dài bằng chữ */
+  height: 3px;
+  color: var(--primary-color);
+  border-radius: 2px;
+  margin: 6px auto 0;
+}
+
+
+.cardIconWrapper svg {
+  width: 24px;
+  height: 24px;
+  color: var(--primary-color);
+}
+
+.videoContainer {
+  height: 342px;
+  width: 90%;
+}
+
+.videoBg {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: #FFFFFF;
+  box-shadow: 0px 10px 40px rgba(0, 0, 0, 0.06);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.principalImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.videoOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* Thêm gạch chân cho tiêu đề Lời chúc mừng */
+.principalMessage {
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 48px;
+  letter-spacing: 0.3px;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+  position: relative;
+  display: inline-block;
+}
+
+
+.principalName {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0.3px;
+  color: var(--primary-color);
+  margin-bottom: 24px;
+}
+
+.principalDescription {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 32px;
+  letter-spacing: 0.5px;
+  color: #101524;
+  margin-bottom: 32px;
+}
+
+.principalButton {
+  display: inline-block;
+  width: 184px;
+  height: 40px;
+  background: var(--primary-color);
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 40px;
+  text-align: center;
+  letter-spacing: 0.3px;
+  color: #FFFFFF;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.principalButton:hover {
+  background: var(--primary-color);
+}
+
+/* School Introduction Section */
+.schoolIntroSection {
+  display: flex;
+  gap: 60px;
+}
+
+.introContent {
+  padding-right: 30px;
+  border-right: 1px solid #D2E0EA;
+}
+
+.introTitle {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 38px;
+  letter-spacing: 0.3px;
+  color: var(--primary-color);
+  margin-bottom: 16px;
+  position: relative;
+  display: inline-block;
+}
+/* Gạch chân */
+.introTitle::after {
+  content: "";
+  display: block;
+  width: 50%;
+  height: 3px;
+  background: var(--primary-color);
+  border-radius: 2px;
+  margin: 6px auto 0;
+}
+
+
+.introDescription {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 32px;
+  letter-spacing: 0.5px;
+  color: #0C101A;
+  margin-bottom: 32px;
+}
+
+.introButton {
+  display: inline-block;
+  width: 184px;
+  height: 40px;
+  background: var(--primary-color);
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 40px;
+  text-align: center;
+  letter-spacing: 0.3px;
+  color: #FFFFFF;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.introButton:hover {
+  background: var(--secondary-color);
+}
+
+.infoCard {
+  background: #FFFFFF;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.05);
+  border-radius: 5px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border: none;
+  text-align: left; /* Đảm bảo nội dung căn trái */
+}
+
+.cardIcon {
+  font-size: 24px;
+  color: var(--primary-color);
+}
+
+.cardTitle {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 27px;
+  letter-spacing: 0.3px;
+  color: #0C101A;
+  margin-bottom: 8px;
+}
+
+.cardDescription {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 24px;
+  letter-spacing: 0.3px;
+  color: #919FAE;
+  margin: 0;
+}
+
+
+
+
+
+
+/* Các styles khác cho icon giữ nguyên */
+
+/* Responsive Styles */
+@media (max-width: 1200px) {
+  .introContent {
+    border-right: none;
+    border-bottom: 1px solid #D2E0EA;
+    padding-right: 0;
+    padding-bottom: 30px;
+    margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .aboutSection {
+    padding: 40px 0;
+  }
+  
+  .principalMessage {
+    font-size: 24px;
+    line-height: 36px;
+  }
+  
+  .principalName {
+    font-size: 20px;
+    line-height: 28px;
+  }
+}
+
+@media (max-width: 576px) {
+  .videoContainer {
+    height: 250px;
+  }
+  
+  .principalMessage {
+    font-size: 20px;
+    line-height: 32px;
+  }
+  
+  .principalName {
+    font-size: 18px;
+    line-height: 24px;
+  }
+  
+  .principalDescription {
+    font-size: 12px;
+    line-height: 24px;
+  }
+}

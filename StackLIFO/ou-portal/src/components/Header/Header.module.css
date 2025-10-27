@@ -1,0 +1,361 @@
+.headerSection {
+  position: relative;
+  width: 100%;
+  height: 528px;
+  overflow: hidden;
+}
+
+.headerBackground {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  background-size: cover;
+  background-position: center;
+  z-index: -1;
+  
+}
+
+.headerNavigation {
+  position: relative;
+  width: 100%;
+  height: 88px;
+  background: transparent;
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+
+.headerNavbar {
+  padding: 16px 0;
+  height: 100%;
+}
+
+.headerBrand {
+  padding: 0;
+  margin: 0;
+  height: 56px;
+  display: flex !important;
+  align-items: center;
+  gap: 16px;
+}
+
+.headerLogo {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+}
+
+.headerSchoolNames {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.headerSchoolName {
+  font-family: 'Open Sans', sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0.2px;
+  color: #FFFFFF;
+  margin: 0;
+}
+
+.headerSchoolNameEn {
+  font-family: 'Open Sans', sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.2px;
+  color: #CECDCD;
+  margin: 0;
+}
+
+.headerNavToggle {
+  border: none;
+  color: white;
+}
+
+.headerNavToggle:focus {
+  box-shadow: none;
+}
+
+.headerNavLinks {
+  gap: 32px;
+}
+
+.headerNavLink {
+  font-family: 'Open Sans', sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0.2px;
+  color: #CECDCD !important;
+  padding: 0 !important;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+/* Gạch chân cho các mục không active khi hover */
+.headerNavLink:not(.active):hover::after {
+  content: '';
+  width: 16px;
+  height: 2px;
+  background: #FFFFFF;
+  border-radius: 4px;
+  margin-top: 8px;
+}
+
+.headerNavLink.active {
+  font-weight: 700 !important;
+  color: #FFFFFF !important;
+  pointer-events: none;
+  cursor: default;
+}
+
+/* Gạch chân cho mục active - luôn hiển thị */
+.navIndicator {
+  width: 16px;
+  height: 2px;
+  background: #FFFFFF;
+  border-radius: 4px;
+  margin-top: 8px;
+}
+
+/* Khi hover vào menu, các mục active sẽ mất gạch chân */
+.headerNavLinks:hover .headerNavLink.active .navIndicator {
+  opacity: 0;
+}
+
+/* Khi hover vào chính mục active thì hiện lại gạch chân */
+.headerNavLink.active:hover .navIndicator {
+  opacity: 1;
+}
+
+/* Khi hover vào menu, các mục active trở về trạng thái bình thường */
+.headerNavLinks:hover .headerNavLink.active {
+  color: #CECDCD !important;
+  font-weight: 400 !important;
+}
+
+/* Khi hover vào chính mục active thì giữ trạng thái active */
+.headerNavLink.active:hover {
+  color: #FFFFFF !important;
+  font-weight: 700 !important;
+}
+
+/* Hiệu ứng khi hover vào các mục không active */
+.headerNavLink:not(.active):hover {
+  color: #FFFFFF !important;
+  font-weight: 700 !important;
+}
+
+.headerNavLink:not(.active):hover::after {
+  content: '';
+  width: 16px;
+  height: 2px;
+  background: #FFFFFF;
+  border-radius: 4px;
+  margin-top: 8px;
+}
+
+.navIndicator {
+  width: 16px;
+  height: 2px;
+  background: #FFFFFF;
+  border-radius: 4px;
+  margin-top: 8px;
+  transition: opacity 0.3s ease;
+}
+
+.headerContentContainer {
+  position: relative;
+  height: calc(528px - 88px);
+  display: flex;
+  align-items: center;
+  transition: margin-top 0.3s ease; /* Thêm transition cho mượt mà */
+}
+
+.coreValuesSection {
+  padding-top: 40px;
+}
+
+.coreValuesTitle {
+  font-family: 'Open Sans', sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  opacity: 0.6;
+  margin-bottom: 24px;
+}
+
+.coreValuesText {
+  font-family: 'Open Sans', sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 40px;
+  letter-spacing: 0.2px;
+  color: #FFFFFF;
+  margin-bottom: 40px;
+  max-width: 703px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px; /* Tạo khoảng cách giữa các cụm từ */
+}
+
+/* Tạo các phần tử span cho từng cụm từ để căn chỉnh */
+.coreValuesText span {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.headerContactButton {
+  width: 145px;
+  height: 40px;
+  background: #0193DC !important;
+  border: none !important;
+  border-radius: 4px !important;
+  font-family: 'Open Sans', sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0.3px;
+  color: #FFFFFF !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.headerContactButton:hover {
+  background: #0180c5 !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991.98px) {
+  .headerNavLinks {
+    gap: 16px;
+    padding: 16px 0;
+    background: rgba(0, 0, 0, 0.7);
+    border-radius: 4px;
+    margin-top: 16px;
+  }
+  
+  .headerNavLink {
+    padding: 8px 16px !important;
+  }
+  
+  .coreValuesText {
+    font-size: 20px;
+    line-height: 32px;
+  }
+  
+  .headerSchoolNames {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .headerSection {
+    height: 450px;
+  }
+  
+  .coreValuesSection {
+    padding-top: 20px;
+  }
+  
+  .coreValuesText {
+    font-size: 18px;
+    line-height: 28px;
+  }
+}
+
+@media (max-width: 576px) {
+  .headerSection {
+    height: 400px;
+  }
+  
+  .coreValuesText {
+    font-size: 16px;
+    line-height: 24px;
+  }
+  
+  .headerContactButton {
+    width: 130px;
+    height: 36px;
+    font-size: 13px;
+  }
+}
+
+/* Hiệu ứng cho navigation khi scroll */
+.headerNavigation.scrolled {
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Hiệu ứng cho các từ trong coreValuesText khi hover */
+.coreValuesText span {
+  transition: color 0.2s ease;
+  cursor: default;
+}
+
+/* Đảm bảo các phần tử có thể nhận hiệu ứng */
+.headerBackground, .headerLogo, .headerNavLink span {
+  will-change: transform, opacity;
+}
+
+/* Hiệu ứng cho nút button */
+.headerContactButton {
+  transition: all 0.3s ease !important;
+}
+
+/* Mobile - Quan trọng: Điều chỉnh khi navbar mở */
+@media (max-width: 991.98px) {
+  .headerContentContainer.navExpanded {
+    margin-top: 260px; /* Đẩy nội dung xuống khi navbar mở */
+  }
+  
+  .headerSection {
+    height: auto;  /* để nội dung co giãn */
+    min-height: 528px; /* Giữ chiều cao tối thiểu */
+    padding-bottom: 20px; /* thêm khoảng cách để không bị che */
+  }
+
+  .headerContentContainer {
+    text-align: center; /* căn giữa cho dễ nhìn */
+    padding: 15px;
+    height: auto;
+    min-height: calc(528px - 88px);
+  }
+
+  .coreValuesSection {
+    font-size: 14px; /* thu nhỏ chữ cho vừa màn hình */
+    line-height: 1.4;
+  }
+
+  .headerContactButton {
+    margin-top: 15px;
+    width: 100%; /* nút full width trên mobile */
+  }
+}
+
+/* Điều chỉnh cho màn hình rất nhỏ */
+@media (max-width: 400px) {
+  .headerContentContainer.navExpanded {
+    margin-top: 250px; /* Đẩy nội dung xuống nhiều hơn trên màn hình nhỏ */
+  }
+}
